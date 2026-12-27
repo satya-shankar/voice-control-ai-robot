@@ -63,7 +63,7 @@ def main():
                     time.sleep(1)
     except KeyboardInterrupt:
         print("\nSending stop and closing...")
-    except (OSError, sr.MicrophoneError) as exc:
+    except OSError as exc:
         print(f"Microphone error: {exc}")
         return 1
     finally:
